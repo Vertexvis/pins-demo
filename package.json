@@ -28,7 +28,7 @@
     "babel-plugin-import": "^1.13",
     "eslint": "<8.0.0",
     "eslint-config-next": "^15.5.7",
-    "eslint-config-prettier": "^8",
+    "eslint-config-prettier": "^10",
     "eslint-plugin-simple-import-sort": "^7.0",
     "prettier": "^2.5",
     "tslib": "^2.9",
