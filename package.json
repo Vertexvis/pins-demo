@@ -9,7 +9,7 @@
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^6.5.0",
     "@mui/material": "^6.5.0",
-    "@vertexvis/api-client-node": "^0.34.0",
+    "@vertexvis/api-client-node": "^0.45.1",
     "@vertexvis/viewer-react": "^0.24.2",
     "chart.js": "^3.8.2",
     "next": "^15.5.29",
@@ -31,7 +31,7 @@
     "eslint-config-prettier": "^8",
     "eslint-plugin-simple-import-sort": "^7.0",
     "prettier": "^2.5",
-    "tslib": "^2.3",
+    "tslib": "^2.9",
     "typescript": "^5.9.3"
   },
   "resolutions": {
