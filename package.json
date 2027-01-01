@@ -9,7 +9,7 @@
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^6.5.0",
     "@mui/material": "^6.5.0",
-    "@vertexvis/api-client-node": "^0.45.1",
+    "@vertexvis/api-client-node": "^0.45.2",
     "@vertexvis/viewer-react": "^0.24.2",
     "chart.js": "^3.8.2",
     "next": "^15.5.29",
